@@ -17,4 +17,4 @@ dependencies = [
 noteman = "noteman.cli:cli"
 
 [project.urls]
-Repository = "https://github.com/yourusername/noteman"
+Repository = "https://github.com/Aditya-489/noteman-PIP.git"
