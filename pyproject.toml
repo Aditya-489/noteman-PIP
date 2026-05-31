@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "noteman"
+version = "0.1.0"
+description = "A minimal CLI tool to create, view, and manage notes with a built-in Linux shortcuts reference"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.8"
+dependencies = [
+    "click>=8.0.0",
+]
+
+[project.scripts]
+noteman = "noteman.cli:cli"
+
+[project.urls]
+Repository = "https://github.com/yourusername/noteman"
